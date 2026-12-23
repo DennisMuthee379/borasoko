@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Soko Bora Shop</title>
+    <link rel="stylesheet" href="pages.css">
+    <script src="common.js" defer></script>
+    <script src="shop.js" defer></script>
+</head>
+<body>
+    <header class="topbar">
+        <h1 id="title">Soko Bora Shop</h1>
+        <a href="/" id="helpLink">Help</a>
+        <button type="button" id="langButton">SW</button>
+        <button type="button" id="cartButton">Cart (0)</button>
+    </header>
+    <main class="wrap">
+        <div class="controls">
+            <label class="sr-only" for="search">Search</label>
+            <input type="search" id="search" maxlength="40">
+            <div id="cats" class="row"></div>
+        </div>
+        <p class="error" id="loadError"></p>
+        <div class="grid" id="grid"></div>
+    </main>
+    <aside class="cart-panel" id="cart" hidden aria-label="Cart"></aside>
+</body>
+</html>
